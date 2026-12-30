@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Migra%C3%A7%C3%A3o+de+Dados+%26+Pipelines+ETL+%40+First+Decision;Interfaces+Front-end+Modernas+com+Next.js%2C+React+%26+TypeScript;Automa%C3%A7%C3%A3o+Inteligente+%26+Orquestra%C3%A7%C3%A3o+Multi-IA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Migra%C3%A7%C3%A3o+de+Dados+%26+Pipelines+ETL+%40+First+Decision;Interfaces+Front-end+Modernas+com+Next.js%2C+React+%26+TypeScript;An%C3%A1lise+de+Requisitos%2C+Produto+%26+Automa%C3%A7%C3%A3o+com+IA" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,17 +15,17 @@
   <a href="https://instagram.com/guilhermeguizin" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40guilhermeguizin-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://github.com/guilhermeguizin1411-lab/sexta-feira-ai-os" target="_blank">
-    <img src="https://img.shields.io/badge/Showcase-Sexta--Feira%20AI%20OS-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Sexta-Feira Showcase" />
+  <a href="https://guilhermeguizin1411-lab.github.io/engenharia-reversa-nubank-reqflow/" target="_blank">
+    <img src="https://img.shields.io/badge/Case%20Nubank-Demo%20Ao%20Vivo-820AD1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Demo Case Nubank" />
   </a>
 </p>
 
 <br>
 
-- **Estagiário de Dados & ETL na First Decision** — atuação em **migração de dados**, extração, transformação, saneamento e validação de cargas corporativas com **SAP Data Services (BODS)**, **Pentaho Data Integration (PDI/Spoon)** e **SQL Server**.
-- **Desenvolvimento Front-end** — construção de interfaces web responsivas, modernas e de alta performance com **Next.js, React, TypeScript, Tailwind CSS**, estética *Liquid Glass* e componentes interativos.
-- **Automação & IA Aplicada** — criação de agentes autônomos, integrações com modelos de linguagem (LLMs) e automação de fluxos de engenharia e produtividade.
-- **Formação** — graduando em **Ciência da Computação**, com certificações em **Análise de Requisitos** e **Histórias de Usuário com IA**.
+- **Estagiário em Dados na First Decision** — atuação em **migração de dados**, extração, transformação, saneamento e validação de cargas corporativas com **SAP Data Services (BODS)**, **Pentaho Data Integration (PDI/Spoon)** e **SQL Server**.
+- **Desenvolvimento Front-end** — construção de interfaces web responsivas e modernas com **Next.js, React, TypeScript, Tailwind CSS** e componentes interativos.
+- **Produto, Requisitos & IA** — engenharia reversa de produtos digitais, Histórias de Usuário (INVEST/BDD), PRDs e automação com modelos de IA.
+- **Formação** — graduando em **Ciência da Computação**.
 
 ---
 
@@ -33,12 +33,12 @@
 
 ```ts
 const guilherme = {
-  role: "Dados & Migração ETL · Desenvolvedor Front-end",
+  role: "Estagiário em Dados · Migração ETL & Front-end",
   company: "First Decision",
   focus: [
     "Migração de Dados & Pipelines ETL (SAP DS · Pentaho · SQL Server)",
     "Front-end Moderno (Next.js · React · TypeScript · Tailwind)",
-    "Automação & Agentes Multi-IA",
+    "Análise de Requisitos, Produto & Automação com IA",
   ],
   socials: {
     linkedin: "linkedin.com/in/guilherme-matos-profissional-ti",
@@ -46,14 +46,6 @@ const guilherme = {
   },
 };
 ```
-
----
-
-### Áreas de Atuação
-
-| Migração de Dados & ETL | Desenvolvimento Front-end | Automação & IA |
-| :--- | :--- | :--- |
-| Construção e manutenção de jobs ETL, mapeamento de entidades, validação de integridade referencial e performance em **SQL Server**, **SAP Data Services** e **Pentaho PDI**. | Arquitetura de componentes reutilizáveis, responsividade, micro-interações e interfaces de alto padrão visual com **Next.js**, **React**, **TypeScript** e **CSS moderno**. | Orquestração Multi-IA, agentes conectados a ferramentas locais/web, automação com **Node.js**, **Python** e **PowerShell** para ganho real de escala. |
 
 ---
 
@@ -79,12 +71,23 @@ const guilherme = {
 
 ### Projetos & Iniciativas em Destaque
 
-| Projeto | Categoria | Descrição & Tecnologias |
+| Projeto | Categoria | Descrição & Links |
 | :--- | :--- | :--- |
-| **[Sexta-Feira AI OS (Showcase)](https://github.com/guilhermeguizin1411-lab/sexta-feira-ai-os)** | Full-Stack · IA · Canvas 3D | Vitrine pública dos módulos core: Orbe Neural 3D (60fps), Globo Terrestre 3D interativo, API de Voz Neural PT-BR (`msedge-tts`) e integração nativa Windows C# (Win32). |
-| **[Wincy](https://github.com/guilhermeguizin1411-lab/wincy)** | Front-end · UI/UX | Aplicação web com identidade visual **Solar Chama**, estética **Liquid Glass**, componentes flutuantes e foco em conversão. |
-| **Migração de Dados & ETL** *(corporativo)* | Dados @ First Decision | Pipelines de extração, saneamento, transformação e carga de dados corporativos com **SAP Data Services**, **Pentaho Spoon** e **SQL Server**. |
-| **[Documentário Cultura Ágil](https://github.com/guilhermeguizin1411-lab/Document-rio-Cultura-gil-1-)** | Engenharia de Software | Estudo aplicado sobre **Scrum, Kanban, Lean, XP** e governança ágil em equipes de tecnologia. |
+| **[Engenharia Reversa Nubank (ReqFlow)](https://github.com/guilhermeguizin1411-lab/engenharia-reversa-nubank-reqflow)** | Produto · Requisitos · Protótipo | Estudo de 13 semanas com Discovery, MoSCoW, INVEST, BDD, PRD, Estratégia de IA e **[Protótipo Interativo ao vivo](https://guilhermeguizin1411-lab.github.io/engenharia-reversa-nubank-reqflow/)**. |
+| **[Sexta-Feira AI OS (Showcase)](https://github.com/guilhermeguizin1411-lab/sexta-feira-ai-os)** | Full-Stack · IA · Canvas 3D | Vitrine pública dos módulos core: Orbe Neural 3D (60fps), Globo Terrestre 3D interativo, API de Voz Neural PT-BR e integração nativa Windows C#. |
+| **[Web Documentário — Cultura Ágil](https://github.com/guilhermeguizin1411-lab/Document-rio-Cultura-gil-1-)** | Front-end · Engenharia de Software | Projeto acadêmico em **Next.js + Tailwind** sobre Scrum, Kanban, Lean e XP — **[Acessar Documentário ao vivo](https://cozy-starship-db5dad.netlify.app/)**. |
+| **[Wincy](https://github.com/guilhermeguizin1411-lab/wincy)** | Front-end · UI/UX | Aplicação web com paleta **Solar Chama**, estética **Liquid Glass** e componentes responsivos. |
+| **Migração de Dados & ETL** *(corporativo)* | Dados @ First Decision | Pipelines de extração, saneamento, transformação e carga com **SAP Data Services**, **Pentaho Spoon** e **SQL Server**. |
+
+---
+
+### Formação & Certificações
+
+- **Ciência da Computação** — UNICEPLAC *(em andamento)*
+- **Gestão de Produtos na Prática — Product Management com IA** — Udemy
+- **Histórias de Usuário com IA** — Udemy
+- **Análise de Requisitos em Produtos Digitais** — Udemy
+- **Desenvolvimento de Sistemas** — UniCesumar
 
 ---
 
