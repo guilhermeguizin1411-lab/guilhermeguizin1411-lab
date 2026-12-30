@@ -74,7 +74,6 @@ const guilherme = {
 | Projeto | Categoria | Descrição & Links |
 | :--- | :--- | :--- |
 | **[Engenharia Reversa Nubank (ReqFlow)](https://github.com/guilhermeguizin1411-lab/engenharia-reversa-nubank-reqflow)** | Produto · Requisitos · Protótipo | Estudo de 13 semanas com Discovery, MoSCoW, INVEST, BDD, PRD, Estratégia de IA e **[Protótipo Interativo ao vivo](https://engenharia-reversa-nubank.pages.dev/)**. |
-| **[Sexta-Feira AI OS (Showcase)](https://github.com/guilhermeguizin1411-lab/sexta-feira-ai-os)** | Full-Stack · IA · Canvas 3D | Vitrine pública dos módulos core: Orbe Neural 3D (60fps), Globo Terrestre 3D interativo, API de Voz Neural PT-BR e integração nativa Windows C#. |
 | **[Web Documentário — Cultura Ágil](https://github.com/guilhermeguizin1411-lab/Document-rio-Cultura-gil-1-)** | Front-end · Engenharia de Software | Projeto acadêmico em **Next.js + Tailwind** sobre Scrum, Kanban, Lean e XP — **[Acessar Documentário ao vivo](https://cozy-starship-db5dad.netlify.app/)**. |
 | **[Wincy](https://github.com/guilhermeguizin1411-lab/wincy)** | Front-end · UI/UX | Aplicação web com paleta **Solar Chama**, estética **Liquid Glass** e componentes responsivos. |
 | **Migração de Dados & ETL** *(corporativo)* | Dados @ First Decision | Pipelines de extração, saneamento, transformação e carga com **SAP Data Services**, **Pentaho Spoon** e **SQL Server**. |
