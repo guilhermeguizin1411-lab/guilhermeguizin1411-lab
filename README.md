@@ -15,9 +15,6 @@
   <a href="https://instagram.com/guilhermeguizin" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40guilhermeguizin-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://engenharia-reversa-nubank.pages.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Case%20Nubank-Demo%20Ao%20Vivo-820AD1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Demo Case Nubank" />
-  </a>
 </p>
 
 <br>
