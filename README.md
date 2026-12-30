@@ -15,7 +15,7 @@
   <a href="https://instagram.com/guilhermeguizin" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-%40guilhermeguizin-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://guilhermeguizin1411-lab.github.io/engenharia-reversa-nubank-reqflow/" target="_blank">
+  <a href="https://engenharia-reversa-nubank.pages.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Case%20Nubank-Demo%20Ao%20Vivo-820AD1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Demo Case Nubank" />
   </a>
 </p>
@@ -73,7 +73,7 @@ const guilherme = {
 
 | Projeto | Categoria | Descrição & Links |
 | :--- | :--- | :--- |
-| **[Engenharia Reversa Nubank (ReqFlow)](https://github.com/guilhermeguizin1411-lab/engenharia-reversa-nubank-reqflow)** | Produto · Requisitos · Protótipo | Estudo de 13 semanas com Discovery, MoSCoW, INVEST, BDD, PRD, Estratégia de IA e **[Protótipo Interativo ao vivo](https://guilhermeguizin1411-lab.github.io/engenharia-reversa-nubank-reqflow/)**. |
+| **[Engenharia Reversa Nubank (ReqFlow)](https://github.com/guilhermeguizin1411-lab/engenharia-reversa-nubank-reqflow)** | Produto · Requisitos · Protótipo | Estudo de 13 semanas com Discovery, MoSCoW, INVEST, BDD, PRD, Estratégia de IA e **[Protótipo Interativo ao vivo](https://engenharia-reversa-nubank.pages.dev/)**. |
 | **[Sexta-Feira AI OS (Showcase)](https://github.com/guilhermeguizin1411-lab/sexta-feira-ai-os)** | Full-Stack · IA · Canvas 3D | Vitrine pública dos módulos core: Orbe Neural 3D (60fps), Globo Terrestre 3D interativo, API de Voz Neural PT-BR e integração nativa Windows C#. |
 | **[Web Documentário — Cultura Ágil](https://github.com/guilhermeguizin1411-lab/Document-rio-Cultura-gil-1-)** | Front-end · Engenharia de Software | Projeto acadêmico em **Next.js + Tailwind** sobre Scrum, Kanban, Lean e XP — **[Acessar Documentário ao vivo](https://cozy-starship-db5dad.netlify.app/)**. |
 | **[Wincy](https://github.com/guilhermeguizin1411-lab/wincy)** | Front-end · UI/UX | Aplicação web com paleta **Solar Chama**, estética **Liquid Glass** e componentes responsivos. |
