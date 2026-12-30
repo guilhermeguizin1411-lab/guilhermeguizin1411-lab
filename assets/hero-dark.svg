@@ -1,0 +1,77 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D172A"/>
+      <stop offset="100%" stop-color="#091E36"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bgDark)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#gridDark)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="17" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <rect x="56" y="40" width="292" height="30" rx="15" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+  <circle cx="76" cy="55" r="4.5" fill="#22C55E"/>
+  <text x="90" y="60" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2">DADOS &amp; ETL @ FIRST DECISION</text>
+
+  <!-- Main Title -->
+  <text x="56" y="128" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Guilherme Matos Alexandre</text>
+  <rect x="56" y="142" width="320" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Subtitle -->
+  <text x="56" y="178" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="19" font-weight="400">Engenharia &amp; Migração de Dados (ETL)  ·  Desenvolvimento Front-end  ·  Automação com IA</text>
+
+  <!-- Tech Pills -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="56" y="208" width="148" height="32" rx="8" fill="#0F2942" stroke="#1D4ED8" stroke-opacity="0.5"/>
+    <text x="130" y="229" text-anchor="middle" fill="#7DD3FC">SAP Data Services</text>
+
+    <rect x="216" y="208" width="118" height="32" rx="8" fill="#0F2942" stroke="#1D4ED8" stroke-opacity="0.5"/>
+    <text x="275" y="229" text-anchor="middle" fill="#7DD3FC">Pentaho PDI</text>
+
+    <rect x="346" y="208" width="112" height="32" rx="8" fill="#0F2942" stroke="#1D4ED8" stroke-opacity="0.5"/>
+    <text x="402" y="229" text-anchor="middle" fill="#7DD3FC">SQL Server</text>
+
+    <rect x="470" y="208" width="142" height="32" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="541" y="229" text-anchor="middle" fill="#E2E8F0">Next.js · React</text>
+
+    <rect x="624" y="208" width="114" height="32" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="681" y="229" text-anchor="middle" fill="#E2E8F0">TypeScript</text>
+
+    <rect x="750" y="208" width="128" height="32" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="814" y="229" text-anchor="middle" fill="#E2E8F0">Agentes de IA</text>
+  </g>
+
+  <!-- Right Minimalist Pipeline Graphic -->
+  <g opacity="0.9">
+    <rect x="935" y="54" width="210" height="172" rx="14" fill="#0B1324" stroke="#1E3A5F" stroke-width="1.2"/>
+    <circle cx="957" cy="74" r="4.5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="972" cy="74" r="4.5" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="987" cy="74" r="4.5" fill="#22C55E" opacity="0.8"/>
+    <line x1="935" y1="90" x2="1145" y2="90" stroke="#1E293B" stroke-width="1"/>
+    <text x="954" y="116" fill="#38BDF8" font-family="Consolas, monospace" font-size="12">$ pipeline --status</text>
+    <text x="954" y="140" fill="#94A3B8" font-family="Consolas, monospace" font-size="11.5">ETL     [ OK · 100% ]</text>
+    <text x="954" y="162" fill="#94A3B8" font-family="Consolas, monospace" font-size="11.5">UI/UX   [ NEXT · TS ]</text>
+    <text x="954" y="184" fill="#94A3B8" font-family="Consolas, monospace" font-size="11.5">AI OPS  [ MULTI-LLM ]</text>
+    <text x="954" y="208" fill="#22C55E" font-family="Consolas, monospace" font-size="11.5">&gt; ready_to_build_</text>
+  </g>
+</svg>

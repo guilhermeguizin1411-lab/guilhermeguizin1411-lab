@@ -1,0 +1,67 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <pattern id="gridLight" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2E8F0" stroke-width="0.9"/>
+    </pattern>
+    <linearGradient id="accentLight" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bgLight)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#gridLight)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="17" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <rect x="56" y="40" width="292" height="30" rx="15" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="76" cy="55" r="4.5" fill="#16A34A"/>
+  <text x="90" y="60" fill="#334155" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2">DADOS &amp; ETL @ FIRST DECISION</text>
+
+  <!-- Main Title -->
+  <text x="56" y="128" fill="#0F172A" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Guilherme Matos Alexandre</text>
+  <rect x="56" y="142" width="320" height="3" rx="1.5" fill="url(#accentLight)"/>
+
+  <!-- Subtitle -->
+  <text x="56" y="178" fill="#334155" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="19" font-weight="500">Engenharia &amp; Migração de Dados (ETL)  ·  Desenvolvimento Front-end  ·  Automação com IA</text>
+
+  <!-- Tech Pills -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="56" y="208" width="148" height="32" rx="8" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="130" y="229" text-anchor="middle" fill="#0369A1">SAP Data Services</text>
+
+    <rect x="216" y="208" width="118" height="32" rx="8" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="275" y="229" text-anchor="middle" fill="#0369A1">Pentaho PDI</text>
+
+    <rect x="346" y="208" width="112" height="32" rx="8" fill="#E0F2FE" stroke="#7DD3FC"/>
+    <text x="402" y="229" text-anchor="middle" fill="#0369A1">SQL Server</text>
+
+    <rect x="470" y="208" width="142" height="32" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="541" y="229" text-anchor="middle" fill="#0F172A">Next.js · React</text>
+
+    <rect x="624" y="208" width="114" height="32" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="681" y="229" text-anchor="middle" fill="#0F172A">TypeScript</text>
+
+    <rect x="750" y="208" width="128" height="32" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="814" y="229" text-anchor="middle" fill="#0F172A">Agentes de IA</text>
+  </g>
+
+  <!-- Right Minimalist Pipeline Graphic -->
+  <g>
+    <rect x="935" y="54" width="210" height="172" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle cx="957" cy="74" r="4.5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="972" cy="74" r="4.5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="987" cy="74" r="4.5" fill="#22C55E" opacity="0.85"/>
+    <line x1="935" y1="90" x2="1145" y2="90" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="954" y="116" fill="#0284C7" font-family="Consolas, monospace" font-size="12" font-weight="700">$ pipeline --status</text>
+    <text x="954" y="140" fill="#475569" font-family="Consolas, monospace" font-size="11.5">ETL     [ OK · 100% ]</text>
+    <text x="954" y="162" fill="#475569" font-family="Consolas, monospace" font-size="11.5">UI/UX   [ NEXT · TS ]</text>
+    <text x="954" y="184" fill="#475569" font-family="Consolas, monospace" font-size="11.5">AI OPS  [ MULTI-LLM ]</text>
+    <text x="954" y="208" fill="#16A34A" font-family="Consolas, monospace" font-size="11.5" font-weight="700">&gt; ready_to_build_</text>
+  </g>
+</svg>
